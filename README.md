@@ -27,7 +27,7 @@ The Document Management System (DMS) is a comprehensive systems analysis and des
 | `DMS_Feasibility_Cost_Benefit.xlsx` | Economic feasibility financial model (ROI, NPV, BEP) |
 | `Lab01_Project_Initiation.docx` | Project initiation, scope, and team definition |
 | `Lab02_System_Request_and_Feasibility.docx` | System request and initial feasibility study |
-| `Lab03_Methodology.docx` | Methodology selection (Waterfall/Agile hybrid justification) |
+| `Lab03_Methodology.docx` | Methodology selection (Waterfall) |
 | `Lab04_Economic_Feasibility.docx` | Detailed economic feasibility report and sensitivity analysis |
 | `Lab05_Staff_Plan.pdf` | Staff plan, roles, and task ownership structure |
 | `Lab06_Work_Plan.pdf` | Work breakdown structure (WBS), milestones, and timeline controls |
